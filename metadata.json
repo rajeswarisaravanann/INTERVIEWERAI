@@ -1,0 +1,5 @@
+{
+  "name": "InterviewAI",
+  "description": "Professional AI-powered interview preparation platform with voice interaction, resume analysis, and real-time feedback.",
+  "requestFramePermissions": ["camera", "microphone"]
+}
